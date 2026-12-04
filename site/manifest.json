@@ -1,6 +1,6 @@
 {
   "schema": "dsh-plugin-index/manifest@1",
-  "generatedAt": "2026-12-04T17:03:11.702Z",
+  "generatedAt": "2026-12-04T23:59:02.660Z",
   "dshBaseline": "0.2.1",
   "tool": {
     "name": "dsh-plugin-index",
@@ -8,9 +8,9 @@
   },
   "documents": {
     "index.json": {
-      "sha256": "0210fc9851b5dca06338185f23b649fa7f1224dcad89ecb5d3dcb20d0e04daaa",
-      "bytes": 1571779,
-      "plugins": 342
+      "sha256": "028523f5fa4ab2e43994007eb110f4d398e0c83ae5539c43e06120c18d16e520",
+      "bytes": 1532919,
+      "plugins": 321
     },
     "reviewed/index.json": {
       "sha256": "1a646ad7ea51571e1a053902070d6a8f2ef2eb07d348235eaae376d6ef01573a",
@@ -18,9 +18,9 @@
       "plugins": 0
     },
     "staging/index.json": {
-      "sha256": "9596489ff82facf71657c3002be45230f44f4ac7c96a9bbd4277d6a9132c9e8b",
-      "bytes": 165207,
-      "plugins": 48
+      "sha256": "22e68531fb89ed426985bd6f2f9130eff559a4b16821ff707346b7d1934724cf",
+      "bytes": 151135,
+      "plugins": 36
     }
   },
   "changed": [
@@ -28,29 +28,33 @@
     "staging/index.json"
   ],
   "stats": {
-    "candidates": 377,
-    "accepted": 342,
+    "candidates": 378,
+    "accepted": 321,
     "reviewed": 0,
-    "staging": 48,
-    "rejected": 60,
+    "staging": 36,
+    "rejected": 82,
     "topRejections": [
       [
-        "gate",
-        26
+        "not-a-bundle",
+        46
       ],
       [
-        "not-a-bundle",
-        23
+        "gate",
+        24
       ],
       [
         "tarball-unreadable",
         11
+      ],
+      [
+        "git-unreachable",
+        1
       ]
     ]
   },
   "sources": {
     "npmRegistry": "https://registry.npmjs.org",
     "githubToken": true,
-    "corpusGeneratedAt": "2026-12-04T16:58:48.104Z"
+    "corpusGeneratedAt": "2026-12-04T23:55:12.107Z"
   }
 }
